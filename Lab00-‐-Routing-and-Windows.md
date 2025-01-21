@@ -11,3 +11,6 @@ This lab is building a similar domain organization setup to what we built last s
 * Tracert - shows the hops a ping takes
 * Get-DnsServerResourceRecord -ZoneName 5.0.10.in–addr.arpa -ComputerName ad01-nick -RRType PTR - shows the PTR reverse records
 * Get-DnsServerResourceRecord -ZoneName nick.local -ComputerName ad01-nick -RRType A - shows the A records of the DNS
+
+### Problems I ran into:
+I ran into no problems during this lab, which was surprising. The only setback was I was running the deliverable codes on my workstation by accident, which was giving me errors. I learned my mistake pretty quickly and ran them on management.
