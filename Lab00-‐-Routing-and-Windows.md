@@ -1,3 +1,6 @@
+### The Lab:
+This lab is building a similar domain organization setup to what we built last semester, however this one was done mostly through new powershell commands instead of the GUI.
+
 ### Commands Used:
 * sconfig - change network configs on windows through powershell
 * Install-WindowsFeature AD-Domain-Services -IncludeManagementTools - install AD services
