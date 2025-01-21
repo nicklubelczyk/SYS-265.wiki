@@ -15,7 +15,7 @@ This lab is building a similar domain organization setup to what we built last s
 ### Problems I ran into:
 I ran into no problems during this lab, which was surprising. The only setback was I was running the deliverable codes on my workstation by accident, which was giving me errors. I learned my mistake pretty quickly and ran them on management.
 
-New Terms:
+### New Terms:
 * Remote Server Administration Tools - Tools on Windows server that allows you to remotely manage roles and services on other Windows servers that are connected to the domain. This is especially useful for configuring server core windows servers, which don't have a GUI.
 * Reverse Lookup Zone - Contains the reverse DNS records specified by their domain names, which is primarily used to resolve ip addresses to their hostnames.
 * Tracert - Command used in windows to trace the path that an packet takes from the source to its destination.
