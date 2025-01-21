@@ -1,5 +1,10 @@
 ### Commands Used:
-* sconfig
-* Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
-* Install-ADDSForest -DomainName domainname.local
-* Get-ADComputer -Filter *
+* sconfig - change network configs on windows through powershell
+* Install-WindowsFeature AD-Domain-Services -IncludeManagementTools - install AD services
+* Install-ADDSForest -DomainName domainname.local - Install ad forest
+* Get-ADComputer -Filter * - displays all the AD computers
+* Get-ADUsers -filter 'Name -like "name*"' -Properties MemberOf - displays all users starting with the name "nick"
+* Get-DnsClientServerAddress - Shows the ip address for the DNS on each of the adapters.
+* Tracert - shows the hops a ping takes
+* Get-DnsServerResourceRecord -ZoneName 5.0.10.in–addr.arpa -ComputerName ad01-nick -RRType PTR - shows the PTR reverse records
+* Get-DnsServerResourceRecord -ZoneName nick.local -ComputerName ad01-nick -RRType A - shows the A records of the DNS
