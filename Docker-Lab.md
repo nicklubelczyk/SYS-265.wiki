@@ -3,22 +3,7 @@ hostnamectl set-hostname "new hostname": sets the hostname for the pc
 
 ### Configuring Network on Ubuntu Using Netplan
 1. sudo netplan generate: generates a netplan config file if it doesn't already exist
-2. change the config file found at /etc/netplan/
-template:
-`#network:`
-  `version: 2`
-  `renderer: networkd`
-  `ethernets:`
-    `enp0s3:`
-      `dhcp4: false`
-      `dhcp6: false`
-      `addresses:`
-      `- 192.168.1.122/24`
-      `routes:`
-      `- to: default`
-        `via: 192.168.1.1`
-      `nameservers:`
-       `addresses: [8.8.8.8,8.8.4.4]`
+2. change the config file found at /etc/netplan/ with your network settings (template can be found here: https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-04-bionic-beaver-linux)
 
 ### How to Make a User Sudo in Ubuntu
 sudo adduser "username" sudo
