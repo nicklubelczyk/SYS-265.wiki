@@ -1,3 +1,7 @@
+### Problems I Ran Into
+it was fixed by running the command "newgrp docker"
+
+
 ### New Commands Used
 hostnamectl set-hostname "new hostname": sets the hostname for the pc
 
