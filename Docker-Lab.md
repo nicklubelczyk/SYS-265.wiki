@@ -1,6 +1,8 @@
-### Problems I Ran Into
-it was fixed by running the command "newgrp docker"
+### Notes
+Docker is pretty awesome! I like it a lot better than having virtual machines designated to do only one job, instead you can just have a docker container.
 
+### Problems I Ran Into
+When I tried running the command "docker version" to display the docker version info, it displayed the client info but not the server and said I denied permissions. I fixed it by running the command "newgrp docker".
 
 ### New Commands Used
 hostnamectl set-hostname "new hostname": sets the hostname for the pc
