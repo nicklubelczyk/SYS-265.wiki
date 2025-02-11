@@ -14,7 +14,7 @@
 2. run the container on port 8083 using "docker run -d --name filebrowser -p 443:8080 -v /calibre/library:/data -v /filebrowser/config:/config
 
 ### Step 4 - How to Access Each Site
-To access the Calibre server, go to "(hostname):8080"
+To access the Calibre server, go to "(hostname):8080", default credentials is username: admin password: admin123
 
 To access the Calibre Web Client, go to "(hostname):8083", default credentials is username: admin password: admin123
 
