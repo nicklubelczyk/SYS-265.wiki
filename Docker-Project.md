@@ -16,6 +16,6 @@
 ### Step 4 - How to Access Each Site
 To access the Calibre server, go to "(hostname):8080"
 
-To access the Calibre Web Client, go to "(hostname):8083"
+To access the Calibre Web Client, go to "(hostname):8083", default credentials is username: admin password: admin123
 
 To access the File Browser, go to "(hostname):443", default credentials is username: admin password: admin
