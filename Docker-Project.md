@@ -1,6 +1,14 @@
 ## Tools required: Docker
 ### Step 1 - Install the Calibre Server
-1. pull the docker using "docker pull linuxserver/calibre:latest"
+1. pull the docker image using "docker pull linuxserver/calibre:latest"
 2. run the container on port 8080 using "docker run -d --name calibre-server -p 8080:8080 -v /calibre/library:/config linuxserver/calibre:latest"
+
+
 ### Step 2 - Install the Calibre Web Client
-1. 
+1. pull the docker image using "docker pull linuxserver/calibre-web:latest"
+2. run the container on port 8083 using "docker run -d --name calibre-web -p 8083:8083 -v /calibre/library:/config linuxserver/calibre-web:latest"
+
+
+### Step 3 - Install the File Browser Client
+1. pull the docker image using "docker pull filebrowser/filebrowser:latest"
+2. run the container on port 8083 using "docker run -d --name filebrowser -p 443:8080 -v /calibre/library:/data -v /filebrowser/config:/config
