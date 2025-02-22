@@ -1,4 +1,4 @@
-In this lab I learned how to use the GIT command and how it functions with the website github.
+In this lab I learned how to use the GIT command and how it functions with the website github. Git is a tool that you can use to record, publish, and transfer data from command-line to the github website. This is very useful to share things like keys, scripts, or other long strings of code that would be difficult to copy and paste.
 
 ### New Commands Used:
 *  git status: displays the git state of the directory and also the staging area
