@@ -16,5 +16,4 @@ In this lab I learned how to use the GIT command and how it functions with the w
 6. click "Add SSH Key"
 7. Enter a title and in the "key" field paste the output from step 3
 8. git remote set-url origin git@github.com:"username"/"repository".git - updates the SSH connection from using HTTPS to SSH.
-
-You can then connect by running the command "ssh -T git@github.com"
+9. You can then connect by running the command "ssh -T git@github.com"
