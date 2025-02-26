@@ -9,12 +9,17 @@ I HATE ANSIBLE! Docker is so so so much better and I never want to touch this to
 
 ### Important Commands
 * ssh-keygen to generate the keys
+
+To set powershell to be the default shell for SSH
 * Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
-New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force -- To set powershell to be the default shell for SSH
+* New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+### Install OpenSSH
 *  install-sshd.ps1 from the github release to install OpenSSH
+
+### How to enable OpenSSH
 * Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
-Start-Service sshd
-Set-Service -Name sshd -StartupType 'Automatic' -- How to enable OpenSSH
+* Start-Service sshd
+* Set-Service -Name sshd -StartupType 'Automatic' -- 
 
 ### Troubleshooting
 * On deliverable 4, I received a total of I think 5 different errors when trying to do passwordless SSH. I hate Ubuntu, and I'm pretty sure it hates me. On all of my Ubuntu machines I can never get my sudo users to work correctly and their permissions get all screwed up, so I just ran the rest of the lab in root and manually went into the deployer directory. I got multiple Permission denied responses from multiple different commands, the Ubuntu machine saying that directories either didn't exist or it didn't have the permission to read, and I can't even tell you what fixed it because I just kept resetting my boxes over and over again, I first tried to troubleshoot it but nothing worked, and then randomly one time I did the setup like normal and for some reason this time it decided to work, not the 4 other times. So, in my IT technician opinion, it was just mad at me.
