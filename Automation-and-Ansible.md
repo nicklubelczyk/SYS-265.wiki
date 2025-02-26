@@ -7,9 +7,6 @@ I HATE ANSIBLE! Docker is so so so much better and I never want to touch this to
 * Installing OpenSSH
 * Webmin
 
-### Important Commands
-* ssh-keygen to generate the keys
-
 ### Networking on Ubuntu
 * sudo useradd -s nick.lubelczyk
 * sudo passwd nick.lubelczyk
@@ -27,7 +24,18 @@ I HATE ANSIBLE! Docker is so so so much better and I never want to touch this to
 * sudo usermod -aG wheel deployer
 * nmtui - use gui to set network settings and hostnames
 
-To set powershell to be the default shell for SSH
+### Ansible Preparation
+* Create "/etc/sudoers.d/sys265" with the contents "deployer ALL=(ALL) NOPASSWD:ALL" on all systems
+
+On controller:
+
+* ssh-keygen -t rsa -b 4096
+* eval $(ssh-agent)
+* ssh-add -t 14400
+* ssh-copy-id deployer@ansible1
+* ssh-copy-id deployer@ansible2
+
+### To set powershell to be the default shell for SSH
 * Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
 * New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 ### Install OpenSSH
