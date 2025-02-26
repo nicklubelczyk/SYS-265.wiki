@@ -4,3 +4,4 @@
 * When trying to install the webmin playbook using ansible galaxy, it would give me the response "missing sudo password". I was able to quickly fix it by adding the flag "--ask-become-pass", which fixed the install.
 * When it can to trying to SSH into management from linux, the OpenSSH install that was provided in the lab didn't work, so instead I installed it from a github https://github.com/PowerShell/Win32-OpenSSH/releases.
 * When trying to SSH into workstation from linux, it wouldn't be able to connect to SSH on port 22 or even ping the machine. I fixed this by enabling all the ICMP rules in the firewall.
+* The chocolatey auto install from ansible did not work, so instead I followed this guide https://chocolatey.org/install to install it on both windows machines.
