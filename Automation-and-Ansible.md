@@ -10,6 +10,17 @@ I HATE ANSIBLE! Docker is so so so much better and I never want to touch this to
 ### Important Commands
 * ssh-keygen to generate the keys
 
+### Networking on Ubuntu
+* sudo useradd -s nick.lubelczyk
+* sudo passwd nick.lubelczyk
+* sudo usermod -aG sudo nick.lubelczyk
+* sudo useradd -s deployer
+* sudo passwd deployer
+* sudo usermod -aG sudo deployer
+* sudo hostnamectl set-hostname controller-nick
+* sudo vi /etc/netplan/00-installer-config.yaml - use the network template in previous journal
+* sudo netplan apply
+
 To set powershell to be the default shell for SSH
 * Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
 * New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
