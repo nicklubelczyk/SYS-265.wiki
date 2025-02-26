@@ -21,11 +21,26 @@ I HATE ANSIBLE! Docker is so so so much better and I never want to touch this to
 * sudo vi /etc/netplan/00-installer-config.yaml - use the network template in previous journal
 * sudo netplan apply
 
+### Networking on Rocky
+* sudo useradd deployer
+* sudo passwd deployer
+* sudo usermod -aG wheel deployer
+* nmtui - use gui to set network settings and hostnames
+
 To set powershell to be the default shell for SSH
 * Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
 * New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 ### Install OpenSSH
 *  install-sshd.ps1 from the github release to install OpenSSH
+
+### Playbooks
+webmin
+![image](https://github.com/user-attachments/assets/592a5a7c-6fa5-4872-9ffc-9b6884fee675)
+apache
+![image](https://github.com/user-attachments/assets/4979661c-3bea-4ac7-aaee-9db7109927da)
+windows_software
+![image](https://github.com/user-attachments/assets/9b66a54c-5167-4a26-aa1e-8c5f6f51af40)
+
 
 ### How to enable OpenSSH
 * Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
