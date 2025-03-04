@@ -3,5 +3,5 @@ New-ADOrganizationalUnit -Name '**OU_NAME**' -ProtectedFromAccidentalDeletion $F
 ### Deleting an OU via powershell
 Remove-ADOrganizationalUnit -Identity "OU=**OU_NAME**,DC=**DOMAIN**,DC=local" -Recursive -Confirm:$false
 ### Moving Items to a new OU
-Move-ADobject 'CN=**OBJECT_NAME**,OU=**OU_NAME**,DC=**DOMAIN**,DC=local' -TargetPath 'OU=new_ou,DC=domain,DC=domain(local)'
+Move-ADobject 'CN=**OBJECT_NAME**,OU=**OU_NAME**,DC=**DOMAIN**,DC=local' -TargetPath 'OU=**NEW_OU**,DC=**DOMAIN**,DC=local'
 ### Searching the Event Log using Powershell
