@@ -12,7 +12,7 @@ In order to delete an OU with this setting on, do this:
 4. Go to the "Object" tab and uncheck "Protect object from accidential deletion
 
 ### Moving Items to a new OU
-* Move-ADobject 'CN=**OBJECT_NAME**,OU=**OU_NAME**,DC=**DOMAIN**,DC=local' -TargetPath 'OU=**NEW_OU**,DC=**DOMAIN**,DC=local'
+* Move-ADobject -Identity 'CN=**OBJECT_NAME**,OU=**OU_NAME**,DC=**DOMAIN**,DC=local' -TargetPath 'OU=**NEW_OU**,DC=**DOMAIN**,DC=local'
 ### Searching the Event Log using Powershell
 * Get-EventLog -LogName System
 * Get-EventLog -LogName System -InstanceID **NUMBER**
