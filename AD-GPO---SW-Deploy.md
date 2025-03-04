@@ -3,7 +3,14 @@
 ### Deleting an OU via powershell
 * Remove-ADOrganizationalUnit -Identity "OU=**OU_NAME**,DC=**DOMAIN**,DC=local" -Recursive -Confirm:$false
 
-If you choose "Protection from accidential deletion" or set -ProtectedFromAccidentalDeletion $True
+If you choose "Protection from accidential deletion" or set "-ProtectedFromAccidentalDeletion $True", you will have trouble deleting it
+
+In order to delete an OU with this setting on, do this:
+1. Open Active Directory Users and Computers
+2. Enable the Advanced Features by clicking "View" in the menu bar and then check off advanced features
+3. Right click the OU and select properties
+4. Go to the "Object" tab and uncheck "Protect object from accidential deletion
+
 ### Moving Items to a new OU
 * Move-ADobject 'CN=**OBJECT_NAME**,OU=**OU_NAME**,DC=**DOMAIN**,DC=local' -TargetPath 'OU=**NEW_OU**,DC=**DOMAIN**,DC=local'
 ### Searching the Event Log using Powershell
