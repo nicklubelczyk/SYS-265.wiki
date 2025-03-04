@@ -1,5 +1,5 @@
 ### Problems I had
-The onlyt problem I had with this lab was I accidentally left the protect from accidental deletion setting on for my Test OU, solution shown below.
+The only problem I had with this lab was I accidentally left the protect from accidental deletion setting on for my Test OU, solution shown below.
 
 ### Creating an OU via powershell
 * New-ADOrganizationalUnit -Name '**OU_NAME**' -ProtectedFromAccidentalDeletion $FALSE
@@ -17,5 +17,7 @@ In order to delete an OU with this setting on, do this:
 ### Moving Items to a new OU
 * Move-ADobject -Identity 'CN=**OBJECT_NAME**,OU=**OU_NAME**,DC=**DOMAIN**,DC=local' -TargetPath 'OU=**NEW_OU**,DC=**DOMAIN**,DC=local'
 ### Searching the Event Log using Powershell
+Command for looking at every system event log
 * Get-EventLog -LogName System
+Once you find the ID you want, you can display it with this command
 * Get-EventLog -LogName System -InstanceID **NUMBER**
