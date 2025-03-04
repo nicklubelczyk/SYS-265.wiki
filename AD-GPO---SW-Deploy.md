@@ -1,3 +1,6 @@
+### Problems I had
+The onlyt problem I had with this lab was I accidentally left the protect from accidental deletion setting on for my Test OU, solution shown below.
+
 ### Creating an OU via powershell
 * New-ADOrganizationalUnit -Name '**OU_NAME**' -ProtectedFromAccidentalDeletion $FALSE
 ### Deleting an OU via powershell
