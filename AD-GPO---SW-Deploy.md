@@ -19,5 +19,7 @@ In order to delete an OU with this setting on, do this:
 ### Searching the Event Log using Powershell
 Command for looking at every system event log
 * Get-EventLog -LogName System
+If you know the event log by keywords, you can use this command
+* Get-EventLog -LogName "System" -Message "**KEYWORDS**"
 Once you find the ID you want, you can display it with this command
 * Get-EventLog -LogName System -InstanceID **NUMBER**
