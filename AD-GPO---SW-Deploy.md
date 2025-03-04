@@ -1,5 +1,8 @@
 ### Problems I had
 The only problem I had with this lab was I accidentally left the protect from accidental deletion setting on for my Test OU, solution shown below.
+### Tools Used in Server Manager
+* File Resource Manager
+* Network Shares
 
 ### Creating an OU via powershell
 * New-ADOrganizationalUnit -Name '**OU_NAME**' -ProtectedFromAccidentalDeletion $FALSE
