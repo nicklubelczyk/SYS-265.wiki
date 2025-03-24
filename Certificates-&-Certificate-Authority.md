@@ -1,3 +1,5 @@
+In this lab I created a root CA, sub CA, and learned how to issue certificates through a domain. I also learned about auto-enrollment of certificates and creating cert templates.
+
 ### New Tools Used
 * Root CA: Top hierarchy of issuing certificates, should only be used to issuing sub CAs and not any website.
 * Sub CA: below Root CA in the hierarchy, can issue certificates to websites and should be used instead of the root.
